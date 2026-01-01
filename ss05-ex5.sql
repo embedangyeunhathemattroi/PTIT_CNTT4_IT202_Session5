@@ -1,0 +1,3 @@
+-- Tạo CSDL
+CREATE DATABASE ss05_ex6;
+USE ss05_ex6;
